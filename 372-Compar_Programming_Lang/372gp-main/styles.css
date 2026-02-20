@@ -1,0 +1,103 @@
+/*
+  styles.css
+  CSC 372, Spring 2025, Group 5 Final Project (Hangman Game)
+  Authors: Adam Fehse, Anthony Martin, Jack Williams, and Arsha Wissinger
+ */
+
+/* Define default light colors */
+:root {
+  --bg: #eeeeee;  /* light‐mode page & container bg */
+  --fg: #000000;  /* light‐mode text */
+}
+
+/* Apply the vars to the body */
+body {
+  background-color: var(--bg);
+  color:            var(--fg);
+  transition:       background 0.3s, color 0.3s;
+  font-size:        18pt;
+}
+
+/* Define input text box formatting*/
+input {
+  font-size: 20pt;
+  width: 160px;
+  text-align: center;
+}
+
+/* Define guess output formatting*/
+#displayWord {
+  font-size: 30pt;
+}
+
+/* Center the three action buttons in one row */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;       /* space between buttons */
+  margin: 0.5rem 0;  /* vertical spacing above/below */
+  button {
+    padding: 25px 40px;
+    font-size: 14pt;
+    font-weight: bold;
+  }
+}
+
+/* Define light/dark mode button formatting*/
+.mode-switcher {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;       /* space between buttons */
+  button {
+    padding: 10px 20px;
+    font-size: 11pt;
+    font-style: italic;
+  }
+}
+
+/* Main game container */
+#game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    /* horizontal centering */
+  text-align: center;     /* for inline/text elements */
+  background-color: var(--bg);
+  color:            var(--fg);
+}
+
+/* Set up margins */
+#game-container > *:not(.mode-switcher) {
+  margin: 0.5rem auto;
+}
+
+/* When .dark is toggled, flip the vars */
+body.dark {
+  --bg: #222222;
+  --fg: #eeeeee;
+}
+
+/* Match form controls */
+body.dark button,
+body.dark input,
+body.dark pre {
+  background-color: var(--bg);
+  color:            var(--fg);
+  border-color:     var(--fg);
+}
+
+/* Confetti pieces upon victory */
+.confetti-piece {
+  position: absolute;
+  top: 0;
+  font-size: 1.5rem;
+  pointer-events: none;
+  animation: fall 6s ease-out forwards;
+}
+
+/* Animate from top to off-screen bottom */
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}

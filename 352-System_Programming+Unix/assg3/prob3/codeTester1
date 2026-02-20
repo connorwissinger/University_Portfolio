@@ -1,0 +1,18 @@
+#!/bin/bash -u
+#
+# File: codeTester1
+# Author: Arsha Wissinger
+# Purpose: Run tests on all files that start with "test" in current directory.
+
+files=$(ls test*)
+for X in ${files}; do
+    ./count <"$X" >myOut 2>myErr
+    echo $? >>myOut
+    ./exCount <"$X" >exOut 2>exErr
+    echo $? >>exOut
+    echo "Test File $X"
+    echo "stdout diffs:"
+    diff -Z myOut exOut
+    echo "stderr diffs:"
+    diff -Z myErr exErr
+done

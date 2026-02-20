@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>Countdown Timer</h1>
+        <script>
+            var count
+            var id
+            function start(){
+                id = window.setInterval(countTimer, 1000)
+                count = 10
+            }
+            function countTimer(){
+                var counter = document.getElementById("counter")
+                if (count==0){
+                    counter.innerHTML="<h1>Time's up!</h1>"
+                } else {
+                    counter.innerHTML="<h1>"+ count +"</h1>"
+                    count--
+                }
+            }
+            function resetTimer(){
+                var counter = document.getElementById("counter")
+                count = 10
+                counter.innerHTML="<h1>"+ count +"</h1>"
+                window.clearInterval(id)
+                id = window.setInterval(countTimer, 1000)
+            }
+        </script>
+    </head>
+    <body style="background-color: black; color: white;" onload="start()">
+        <div id="counter" style="border: 1px solid white; padding: 10px; font-size: 20px; background-color: black;"></div>
+        <input type="button" onclick="resetTimer()" value="Reset Timer">
+    </body>
+</html>

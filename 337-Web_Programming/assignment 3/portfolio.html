@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #header{
+                background-color: gray;
+                font-size: 25px;
+            }
+        </style>
+        <script>
+
+            function launchColor(){
+                var body = document.getElementsByTagName("body")[0]
+                body.style["background-color"] = "beige";
+                body.style["color"] = "navy";
+            }
+
+            function borNavy(id){
+                var image = document.getElementById(id)
+                image.style["border"] = "2px solid navy"
+            }
+
+            function borYellow(id){
+                var image = document.getElementById(id)
+                image.style["border"] = "2px solid yellow"
+            }
+
+            function store(){
+                var info = []
+                var radio = []
+                var textInp = document.getElementById("textInp")
+                var emailInp = document.getElementById("emailInp")
+                var radio1 = document.getElementById("radio1")
+                var radio2 = document.getElementById("radio2")
+                var radio3 = document.getElementById("radio3")
+                radio.push(radio1)
+                radio.push(radio2)
+                radio.push(radio3)
+                info.push(textInp)
+                info.push(emailInp)
+                info.push(radio)
+                window.localStorage.setItem("feedback", info)
+            }
+
+        </script>
+        <title>Portfolio</title>
+    </head>
+    <body onload="launchColor()">
+        <!--nav bar-->
+        <div id="header">
+            <a style="color: gold;" href="index.html">Home</a>
+            <a style="color: gold;" href="about.html">About</a>
+            <!--<a style="color: gold;" href="portfolio.html">Portfolio</a>-->
+            <a style="color: gold;" href="contact.html">Contact Us</a>
+        </div>
+        <!--grid layout-->
+        <div>
+            <div>
+                <img id="one" src="perry1.jpg" style="float: left; width:250px; height: 200px; border: 2px solid navy" onmouseover="borYellow('one')" onmouseleave="borNavy('one')">
+            </div>
+            <div>
+                <img id="two" src="perry2.jpg" style="float: left; width:250px; height: 100px; border: 2px solid navy" onmouseover="borYellow('two')" onmouseleave="borNavy('two')">
+            </div>
+            <div>
+                <img id="three" src="perry3.png" style="float: left; width:250px; height: 200px; border: 2px solid navy" onmouseover="borYellow('three')" onmouseleave="borNavy('three')">
+            </div> 
+        </div>
+        <!--form-->
+        <div style="float:left">
+            <br>
+            <form id="form">
+                <div>
+                    <label for="textInp">Name: </label>
+                    <input type="text" id="textInp">
+                </div>
+                <div>
+                    <label for="emailInp">Email: </label>
+                    <input type="email" id="emailInp">
+                </div>
+                <div>
+                    <label>Website feedback: </label>
+                    <br>
+                    Good <input type="radio" name="radioInp" checked id="radio1">
+                    Okay <input type="radio" name="radioInp" id="radio2">
+                    Needs Improvement <input type="radio" name="radioInp" id="radio3">
+                </div>
+                <div>
+                    <input type="submit" value="Submit Info" onclick="store()">
+                </div>
+            </form>
+        </div>
+        <footer style="position: fixed; bottom: 15px; left: 250px">Website created by Arsha Wissinger</footer>
+    </body>
+</html>

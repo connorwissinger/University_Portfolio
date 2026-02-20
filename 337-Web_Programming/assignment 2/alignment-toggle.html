@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <title>Text Alignment Toggle</title>
+    <script>
+        function toggle() {
+            var body = document.getElementsByTagName("body")[0]
+            if (body.style["text-align"] == "left"){
+                body.style["text-align"] = "center"
+            } else if (body.style["text-align"] == "center"){
+                body.style["text-align"] = "right"
+            } else {
+                body.style["text-align"] = "left"
+            }
+        }
+
+    </script>
+    <body>
+        <h2 style="font-size: 30px;">Toggle Text Alignment</h2>
+        <a style="color: red; font-size: 20px; padding: 5px; font-weight: bold;" href="#" onclick="toggle()">Toggle Text Alignment</a>
+        <div>
+            <p>The button above "Toggle Text Alignment" when clicked, will rotate the text alignment from left, center, and right.</p>
+        </div>
+    </body>
+</html>

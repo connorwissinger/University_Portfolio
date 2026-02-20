@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <title>Home</title>
+    <!--alert is print statement-->
+    <script> 
+        function toggle() {
+            var body = document.getElementsByTagName("body")[0]
+
+            /*if (body.style["background-color"] == "white"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }*/
+
+            var t = window.localStorage.getItem("theme")
+            if (t==null||t=="black"){
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+                window.localStorage.setItem("theme","white")
+            } else {
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+                window.localStorage.setItem("theme","black")
+            }
+
+        }
+
+        function getTheme() {
+            var t = window.localStorage.getItem("theme")
+            var body = document.getElementsByTagName("body")[0]
+
+            if (t==null||t=="black"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }
+        }
+
+    </script>
+        <!--<script>
+            function alternateRowColors(){
+                var tr_list = document.getElementsByTagName("tr")
+                for (var i=0;i<3;i++){
+                    if (i%2==0){
+                        tr_list[i].style["background-color"]="red"
+                    }
+                }
+            }
+        </script>
+        <body onload="alternateRowColors()">
+            <table>
+            <tr>
+                <td>111</td>
+                <td>222</td>
+            </tr>
+            <tr>
+                <td>333</td>
+                <td>444</td>
+            </tr>
+            <tr>
+                <td>555</td>
+                <td>666</td>
+            </tr>
+        </table>
+        </body> -->     
+    <!--<body style="background-color: black; color: white; font-size: 10px">-->
+    <body onload="getTheme()">
+
+        <!-- style="text-allign: center" -->
+
+        <h1 style="font-size: 30px; color: red;">Welcome to Our Website!</h1>
+
+        <div>
+            <!--<a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="index.html">Home</a>-->
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="about.html">About</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="gallery.html">Gallery</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="contact.html">Contact</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="#" onclick="toggle()">Toggle Theme</a>
+        </div>
+
+        <br>
+
+        <div>
+            <img src="indexImage.jpg">
+        </div>
+
+        <br>
+
+        <div>
+            <table style="border: 2px blue solid; font-size: 12px" border="1">
+                <div>
+                    <th>Movie Name</th>
+                    <th>Release Date</th>
+                </div>
+
+                <tr>
+                    <td>The Lord of the Rings: The Fellowship of the Ring</td>
+                    <td>2001</td>
+                </tr>
+                <tr>
+                    <td>The Lord of the Rings: The Two Towers</td>
+                    <td>2002</td>
+                </tr>
+            </table>
+        </div>
+
+    </body>
+</html>

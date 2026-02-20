@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <title>Gallery</title>
+    <script> 
+        function toggle() 
+        {
+            var body = document.getElementsByTagName("body")[0]
+            if (body.style["background-color"] == "white"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }
+        }
+    </script>
+    <body style="background-color: black; color: white; font-size: 10px">
+
+        <h3 style="font-size: 25px; color: red;">Gallery</h3>
+
+        <div>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="index.html">Home</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="about.html">About</a>
+            <!--<a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="gallery.html">Gallery</a>-->
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="contact.html">Contact</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="#" onclick="toggle()">Toggle Theme</a>
+        </div>
+
+        <br>
+
+        <div>
+            <table style="border: 2px blue solid;" border="1">
+                <div>
+                    <th>Movie Name</th>
+                    <th>Release Date</th>
+                    <th>Ratings (IMDb)</th>
+                </div>
+
+                <tr>
+                    <td><img src="fellowship_of_the_ring.jpg" width="100px"><p style="font-size: 12px;">The Fellowship of the Ring follows a <br> group of heroes who set out to destroy <br> a powerful ring.</p></td>
+                    <td>12/19/2001</td>
+                    <td>8.9/10</td>
+                </tr>
+                <tr>
+                    <td><img src="the_two_towers.jpg" width="100px"><p style="font-size: 12px;">The Two Towers follows a group of <br> heroes as they fight to protect their home <br> from the dark forces in play.</p></td>
+                    <td>12/18/2002</td>
+                    <td>8.8/10</td>
+                </tr>
+                <tr>
+                    <td><img src="the_return_of_the_king.jpg" width="100px"><p style="font-size: 12px;">The Return of the King follows a group of <br> heroes in their final battle for middle-earth.</p></td>
+                    <td>12/17/2003</td>
+                    <td>9.0/10</td>
+                </tr>
+            </table>
+        </div>
+
+    </body>
+</html>

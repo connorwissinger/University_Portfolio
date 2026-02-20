@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <title>About</title>
+    <script> 
+        function toggle() 
+        {
+            var body = document.getElementsByTagName("body")[0]
+            if (body.style["background-color"] == "white"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }
+        }
+    </script>
+    <body style="background-color: black; color: white; font-size: 10px">
+
+        <h2 style="font-size: 25px; color: red;">About Us</h2>
+
+        <div>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="index.html">Home</a>
+            <!--<a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="about.html">About</a>-->
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="gallery.html">Gallery</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="contact.html">Contact</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="#" onclick="toggle()">Toggle Theme</a>
+        </div>
+
+        <div>
+            <p>Our company was founded on January 21st, 2025.  Our goal is to have a database of movie entries and when they were released. Our employee works really hard to keep our product up to date, correct, and not incorrect! Our effort is to make sure no one has to ask themself "Hey, when did The Fellowship of the Ring come out again?"</p>
+        </div>
+
+        <div>
+            <p>Meet our team! In no particular order we have all of our employees listed below:</p>
+            <ul>
+                <li>Me</li>
+                <li>Myself</li>
+                <li>I</li>
+            </ul>
+        </div>
+
+        <div>
+            <table style="border: 2px blue solid;" border="1">
+                <div>
+                    <th>Employee Name</th>
+                    <th>Age</th>
+                    <th>Date Joined</th>
+                </div>
+
+                <tr>
+                    <td>Me</td>
+                    <td>90</td>
+                    <td>01/21/2025</td>
+                </tr>
+                <tr>
+                    <td>Myself</td>
+                    <td>10</td>
+                    <td>01/21/2025</td>
+                </tr>
+                <tr>
+                    <td>I</td>
+                    <td>50</td>
+                    <td>01/21/2025</td>
+                </tr>
+            </table>
+        </div>
+
+    </body>
+</html>

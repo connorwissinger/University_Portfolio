@@ -1,0 +1,41 @@
+'''
+File: battleship-tests.txt
+Author: Arsha Wissinger
+Purpose: The purpose of this file is to create black box
+tests for my battleship.py file that cover two normal behavior tests
+and two error behavior tests.
+'''
+
+# Test 1 (edge case)
+# This tests whether the program can handle an empty file
+an empty file
+# End of test
+
+# Test 2 (regular)
+# This tests whether the program can handle a non empty list of guesses
+'4 6'
+'9 0'
+'3 4'
+# End of test
+
+# Test 3 (regular)
+# This tests whether the program can handle a non empty list of placements
+'A 0 2 4 2'
+'P 9 0 9 1'
+# End of test
+
+# Test 4 (error)
+# This tests if the program can handle negative inputs
+'-9 2'
+'-1 -4'
+# End of test
+
+# Test 5 (error)
+# This tests if the program can handle more than 5 ships
+'A 0 7 4 7'
+'P 4 2 5 2'
+'D 7 5 7 3'
+'B 2 2 2 5'
+'S 9 9 9 7'
+'A 4 9 4 5'
+# End of test

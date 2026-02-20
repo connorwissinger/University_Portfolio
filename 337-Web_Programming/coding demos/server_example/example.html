@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function storeUser(){
+                var username = document.getElementById('username').value
+                window.localStorage.setItem('username', username)
+            }
+            function updateUrls()
+            {
+                var username = window.localStorage.getItem('username')
+                if(username!=null){
+                    var alist = document.getElementsByTagName('a')
+                    for(var i=0;i<alist.length;i++)
+                    {
+                        var par = '?username=' + username
+                        alist[i].href += par
+                    }
+                }
+            }
+            function sendReq(url){
+                var username = window.localStorage.getItem('username')
+                var body = {}
+                if(username!=null){
+                    body = {'username':username}
+                }
+                fetch(url, {
+                    'headers': {'Content-Type': 'application/json'},
+                    'method': 'POST',
+                    'body': JSON.stringify(body)
+                })
+                .then(function(res){
+                    return res.text()
+                })
+                .then(function(text){
+                    document.open()
+                    document.write(text)
+                    document.close()
+                })
+                .catch(function(err){
+                    console.log(err)
+                })
+            }
+        </script>
+    </head>
+    <body onload="updateUrls()">
+        <nav>
+            <a onclick="sendReq('home')">Home</a>
+            <a onclick="sendReq('create_user')">Create user</a>
+            <a onclick="sendReq('login')">Login</a>
+            <a onclick="sendReq('manage')">Manage courses</a>
+        </nav>
+        <body>
+            <form method="POST" action="lgn_action">
+                Username: <input type="text" name="username" id="username"><br>
+                Password: <input type="password" name="password"><br>
+                <input type="submit" onclick="storeUser()"> 
+            </form>
+        </body>
+    </body>
+</html>

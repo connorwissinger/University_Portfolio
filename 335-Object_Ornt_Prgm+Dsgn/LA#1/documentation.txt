@@ -1,0 +1,27 @@
+Arsha Wissinger
+Long Assignment #1
+9-18-24
+
+1. 	I read text from a file using java.util.Scanner and java.io.file where I created
+	a file object with my input.txt file, and then used my scanner to iterate through
+	that line by line and add each string (or quote) to my array of quotes. I used the 
+	java.util.Random import to pick a random quote from the array of quotes that I 
+	constructed. I created an array of size 10 to hold my 10 quotes and used my random 
+	import to generate an integer between 0 and 9 which I used as my array index to 
+	choose a quote randomly.
+	
+2.	To produce my encrypted text I created a HashMap where my keys are the original
+	alphabet letters and their mapped value was their randomly chosen counterpart to take
+	its place. I got their counterparts by creating an ArrayList of letters and shuffling
+	the list, I mapped each letter in the alphabet to its counterpart in the ArrayList.
+	
+3. 	To keep track of user guesses I created an ArrayList of arrays of length 2, with each
+	array containing the letter to replace in index 0, and the letter that is being replaced
+	in index 1. The ArrayList has all of its guesses in order as they are appended with each
+	guess making them in chronological order.
+	
+4. 	To verify that the user has completed the puzzle I used a while loop that had the method
+	isGameOver which stated while isGameOver returned false and has not concluded, it will
+	keep iterating through rounds of guessing until it has been concluded. On conclusion the
+	closing statements are printed and the scanner is closed. So on each iteration of guesses
+	the while loop will check if the game has been completed or if it is still in progress.

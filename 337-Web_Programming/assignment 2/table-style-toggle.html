@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <title>Table Style Toggle</title>
+    <script>
+        function toggle() {
+            var table = document.getElementsByTagName("table")[0]
+            var t = window.localStorage.getItem("table-style")
+            if (t==null||t=="1"){
+                var rows = table.getElementsByTagName("tr")
+                for (var i=0;i<rows.length;i++){
+                    if (i%2==0){
+                        rows[i].style["background-color"] = "gray"
+                    } else {
+                        rows[i].style["background-color"] = "white"
+                    }
+                }
+                table.style["padding"] = "0px"
+                table.style["border"] = "5px solid black"
+                table.border = "1"
+                table.style["border-collapse"] = "separate"
+                window.localStorage.setItem("table-style","2")
+            } else if(t=="2") {
+                var rows = table.getElementsByTagName("tr")
+                for (var i=0;i<rows.length;i++){
+                    rows[i].style["background-color"] = "white"
+                }
+                table.border = "0"
+                table.style["border"] = "0px solid black"
+                table.style["padding"] = "5px"
+                table.style["border-collapse"] = "separate"
+                window.localStorage.setItem("table-style","3")
+            } else {
+                table.border = "1"
+                table.style["border"] = "2px solid black"
+                table.style["padding"] = "0px"
+                table.style["border-collapse"] = "collapse"
+                window.localStorage.setItem("table-style","1")
+            }
+        }
+
+        function getTheme() {
+            var table = document.getElementsByTagName("table")[0]
+            var t = window.localStorage.getItem("table-style")
+            if (t==null||t=="1"){
+                table.border = "1"
+                table.style["padding"] = "0px"
+                table.style["border-collapse"] = "collapse"
+                table.style["border"] = "2px solid black"
+                window.localStorage.setItem("table-style","1")
+            } else if(t=="2") {
+                var rows = table.getElementsByTagName("tr")
+                for (var i=0;i<rows.length;i++){
+                    if (i%2==0){
+                        rows[i].style["background-color"] = "gray"
+                    } else {
+                        rows[i].style["background-color"] = "white"
+                    }
+                }
+                table.border = "1"
+                table.style["padding"] = "0px"
+                table.style["border"] = "5px solid black"
+                table.style["border-collapse"] = "separate"
+                window.localStorage.setItem("table-style","2")
+            } else {
+                var rows = table.getElementsByTagName("tr")
+                for (var i=0;i<rows.length;i++){
+                    rows[i].style["background-color"] = "white"
+                }
+                table.border = "0"
+                table.style["padding"] = "5px"
+                table.style["border-collapse"] = "separate"
+                table.style["border"] = "0px solid black"
+                window.localStorage.setItem("table-style","3")
+            }
+        }
+
+    </script>
+    <body onload="getTheme()">
+        <h2>Toggle Table Style</h2>
+        <a style="background-color: black; color: white; font-size: 20px; padding: 5px" href="#" onclick="toggle()">Toggle Table Style</a>
+        <br>
+        <br>
+        <div>
+            <table>
+                <tr>
+                    <th style="padding: 5px">Days of the week</th>
+                    <th style="padding: 5px">Rating</th>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Monday</td>
+                    <td style="padding: 2px">1/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Tuesday</td>
+                    <td style="padding: 2px">2/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Wednesday</td>
+                    <td style="padding: 2px">4/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Thursday</td>
+                    <td style="padding: 2px">5/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Friday</td>
+                    <td style="padding: 2px">8/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Saturday</td>
+                    <td style="padding: 2px">10/10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 2px">Sunday</td>
+                    <td style="padding: 2px">7/10</td>
+                </tr>
+            </table>
+        </div>
+    </body>
+</html>

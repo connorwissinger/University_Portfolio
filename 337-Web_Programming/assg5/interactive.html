@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>Interactive Form</h1>
+        <script>
+            function validate(){
+                var name = document.getElementById("name").value
+                if (name==""){
+                    alert("Please enter name.")
+                }
+            }
+            function greeting(){
+                var name = document.getElementById("name").value
+                var greeting = document.getElementById("greet")
+                greeting.value = "Hello " + name + "!"
+            }
+            function background(){
+                var body = document.getElementsByTagName("body")[0]
+                var color = document.getElementById("color").value
+                body.style["background-color"] = color
+            }
+        </script>
+    </head>
+    <body style="background-color: black; color: white; padding: 10px;">
+        <form style="border: 1px solid white;">
+            <div>Name: <input type="text" id="name" oninput="greeting()"></div>
+            <div>Background Color: <input type="color" id="color" oninput="background()"></div>
+            <div><input type="text" id="greet"></div>
+            <div><input type="submit" onclick="validate()" value="Submit"></div>
+        </form>
+    </body>
+</html>

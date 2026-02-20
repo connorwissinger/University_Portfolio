@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function randomStyle(){
+                var body = document.getElementById("body")
+                var backgroundStr = "rgb("+Math.floor(Math.random()*255)+","+Math.floor(Math.random()*255)+","+Math.floor(Math.random()*255)+")"
+                var colorStr = "rgb("+Math.floor(Math.random()*255)+","+Math.floor(Math.random()*255)+","+Math.floor(Math.random()*255)+")"
+                body.style["background-color"] = backgroundStr
+                body.style["color"] = colorStr
+            }
+        </script>
+    </head>
+    <body onload="randomStyle()" id="body">
+        <h1>Contact Information</h1>
+        <a href="/product" style="color: green;">Products</a><br>
+        <p>Email: contact@company.com</p>
+        <p>Phone: 123-456-7890</p>
+    </body>
+</html>

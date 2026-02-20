@@ -1,0 +1,30 @@
+root@9c38f30b5fbf:~/asm1# la -al
+total 4113
+drwxrwxrwx 1 root root     512 Jun  6 19:33 .
+drwx------ 1 root root    4096 Jun  6 19:36 ..
+-rwxrwxrwx 1 root root 4172980 Jun  6 18:37 Mars4.5la.jar
+-rwxrwxrwx 1 root root     243 Jun  6 18:37 applin.c
+-rwxrwxrwx 1 root root    1808 Jun  6 18:37 asm_preProject.s
+-rwxrwxrwx 1 root root    6816 Jun  6 18:37 grade_preProject
+-rwxrwxrwx 1 root root     912 Jun  6 18:37 holloway.c
+-rwxrwxrwx 1 root root     533 Jun  6 18:33 madlibs.java
+-rwxrwxrwx 1 root root    5299 Jun  6 18:37 mips_checker.pl
+-rwxrwxrwx 1 root root     838 Jun  6 18:37 pawka.c
+-rwxrwxrwx 1 root root     168 Jun  6 18:37 stein.c
+-rwxrwxrwx 1 root root     111 Jun  6 18:37 test_01.out
+-rwxrwxrwx 1 root root     937 Jun  6 18:37 test_01.s
+root@9c38f30b5fbf:~/asm1# ./grade_preProject.s
+bash: ./grade_preProject.s: No such file or directory
+root@9c38f30b5fbf:~/asm1# ./grade_preProject
+Compiling all of the Java sources - your code, plus all of the testcases...
+
+************* Running the testcases *************
+
+******************************
+* Testcase 'test_01.s' passed
+******************************
+
+
+Testcases passed.  Your environment appears to be working correctly.
+
+root@9c38f30b5fbf:~/asm1#

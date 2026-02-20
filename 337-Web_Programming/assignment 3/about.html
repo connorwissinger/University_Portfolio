@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #header{
+                background-color: gray;
+                font-size: 25px;
+            }
+        </style>
+        <script>
+
+            function launchColor(){
+                var body = document.getElementsByTagName("body")[0]
+                body.style["background-color"] = "beige";
+                body.style["color"] = "navy";
+            }
+
+            function swapHidden(){
+                var first = document.getElementById("one");
+                var second = document.getElementById("two");
+                if (first.style["visibility"]=="visible"){
+                    first.style["visibility"]="hidden"
+                    second.style["visibility"]="visible"
+                } else {
+                    first.style["visibility"]="visible"
+                    second.style["visibility"]="hidden"
+                }
+            }
+
+        </script>
+        <title>About Us</title>
+    </head>
+    <body onload="launchColor()">
+        <!--nav bar-->
+        <div id="header">
+            <a style="color: gold; float: left;" href="index.html">Home</a>
+            <br>
+            <!--<a style="color: gold;" href="about.html">About</a>-->
+            <a style="color: gold; float: left;" href="portfolio.html">Portfolio</a>
+            <br>
+            <a style="color: gold; float: left;" href="contact.html">Contact Us</a>
+            <br>
+        </div>
+        <div>
+            <p>
+                <img src="perry.png" style="float:left; position: relative;">          
+                <span>This is an image captured of Perry the Playpus while in his public form. It is INCREDIBLY rare that we were able to catch a photo of him, he usually is incredibly elusive and will not allow anyone to get a photograph of him.</span>  
+            </p>
+        </div>
+        <div>
+            <p id="one" style="visibility: visible">THIS IS THE FIRST TEXT WHICH IS CAPITALIZED</p>
+            <br>
+            <p id="two" style="visibility: hidden">this is the second text which is lowercase</p>
+        </div>
+        <input type="button" onclick="swapHidden()" value="swap visibility">
+        <footer style="position: fixed; bottom: 15px; left: 250px">Website created by Arsha Wissinger</footer>
+    </body>
+</html>

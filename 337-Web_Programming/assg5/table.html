@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>Interactive Table</h1>
+        <script>
+            function highlight(row){
+                if (row.style["background-color"] == "black"){
+                    row.style["background-color"] = "olive"
+                } else {
+                    row.style["background-color"] = "black"
+                }
+            }
+            var count = 1
+            function addRow(){
+                var name = document.getElementById("name")
+                var age = document.getElementById("age")
+                var other = document.getElementById("city")
+                var table = document.getElementById("table")
+                
+                // add row count attribute (to index when adding rows)
+                var tr = document.createElement("tr")
+                tr.setAttribute("onmouseover", "highlight(this)")
+                tr.setAttribute("onmouseleave", "highlight(this)")
+                tr.setAttribute("id", count)
+                table.appendChild(tr)
+
+                // add name td
+                var td = document.createElement("td")
+                var text = document.createTextNode(name.value)
+                td.style.border = "1px solid white"
+                td.style.padding = "10px"
+                td.appendChild(text)
+                tr.appendChild(td)
+
+                // add age td
+                td = document.createElement("td")
+                text = document.createTextNode(age.value)
+                td.style.border = "1px solid white"
+                td.style.padding = "10px"
+                td.appendChild(text)
+                tr.appendChild(td)
+
+                // add city td
+                td = document.createElement("td")
+                text = document.createTextNode(city.value)
+                td.style.border = "1px solid white"
+                td.style.padding = "10px"
+                td.appendChild(text)
+                tr.appendChild(td)
+
+                // add delete button
+                var button = document.createElement("input")
+                button.style.padding = "10px"
+                button.setAttribute("type", "button")
+                button.setAttribute("value", "Delete")
+                button.setAttribute("onclick", "document.getElementById('"+count+"').remove()")
+                tr.appendChild(button)
+
+                // increment index
+                count += 1
+            }
+        </script>
+    </head>
+    <body style="background-color: black; color: white;">
+        <table id="table" style="border: 2px solid; padding: 10px; border-collapse: collapse;"></table>
+        <br>
+        Name:<input type="text" id="name">
+        Age:<input type="text" id="age">
+        City:<input type="text" id="city">
+        <input type="button" value="Add" onclick="addRow()">
+    </body>
+</html>

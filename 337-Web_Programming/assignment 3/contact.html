@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #header{
+                background-color: gray;
+                font-size: 25px;
+            }
+            #diffColor{
+                background-color: navy;
+                color: beige;
+            }
+        </style>
+        <script>
+
+            function launchColor(){
+                var body = document.getElementsByTagName("body")[0]
+                body.style["background-color"] = "beige";
+                body.style["color"] = "navy";
+            }
+
+            function validate(){
+                var textInp = document.getElementById("textInp");
+                var emailInp = document.getElementById("emailInp");
+                var checkbox = document.getElementById("checkbox");
+                var textbox = document.getElementById("textBox");
+                console.log(textInp.value);
+                console.log(emailInp.value);
+                console.log(textbox.value);
+                console.log(checkbox.checked);
+                if (textInp.value == ""){
+                    alert("Please add name");
+                } else if (emailInp.value == ""){
+                    alert("Please add email");
+                } else if (textbox.value == "") {
+                    alert("Please add text to textbox");
+                } else if (checkbox.checked == false){
+                    alert("Please accept terms and agreements");
+                } else {
+                    alert("Form Submitted");
+                }
+            }
+
+        </script>
+        <title>Contact Us</title>
+    </head>
+    <body onload="launchColor()">
+        <!--nav bar-->
+        <div id="header">
+            <a style="color: gold;" href="index.html">Home</a>
+            <a style="color: gold;" href="about.html">About</a>
+            <a style="color: gold;" href="portfolio.html">Portfolio</a>
+            <!--<a style="color: gold;" href="contact.html">Contact Us</a>-->
+        </div>
+        <div style="float:left">
+            <br>
+            <form id="form">
+                <!--CSS positioning for each div-->
+                <div style="position: relative;">
+                    <label for="textInp">Name: </label>
+                    <input type="text" id="textInp">
+                </div>
+                <div style="position: relative;">
+                    <label for="emailInp">Email: </label>
+                    <input type="email" id="emailInp">
+                </div>
+                <div style="position: relative;">
+                    <label>Text (Required): </label>
+                    <br>
+                    <textarea rows="5" cols="40" id="textBox"></textarea>
+                </div>
+                <div style="position: relative;">
+                    <label>Reason for contact: </label>
+                    <br>
+                    General Question <input type="radio" name="radioInp" checked id="radio1">
+                    Support <input type="radio" name="radioInp" id="radio2">
+                    Partnership <input type="radio" name="radioInp" id="radio3">
+                </div>
+                <div style="position: relative;">
+                    <label>Do you agree to terms and conditions? </label>
+                    <br>
+                    I agree to the terms and conditions<input type="checkbox" id="checkbox">
+                </div>
+                <div style="position: relative;">
+                    <input type="submit" value="Submit Info" onclick="validate()">
+                </div>
+            </form>
+        </div>
+        <footer style="position: fixed; bottom: 15px; left: 250px">Website created by Arsha Wissinger</footer>
+    </body>
+</html>

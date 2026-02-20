@@ -1,0 +1,36 @@
+
+/*
+ * Authors: Bushra Hakami (UA: bushrahakami) and Arsha Wissinger (UA: arshawissinger)
+ */
+ 
+ Design Choices:
+
+ 	Classes:
+ 		The classes we designed were Book.java, Management.java, and MyLibrary.java. We decided to split the project into these 3 classes
+ 		as we wanted a class to represent an individual book object with variables to hold all the data unique to the book. The Management class to represent 
+ 		the library itself holding the arrayList of books and methods that use the collection of books. Lastly, the MyLibrary class is used to implement
+ 		the two aforementioned classes as a text based user interface. We thought it best to split it into three classes so as to represent our view, controller, and model
+ 		maintaining good coding practices.
+ 		
+ 	Imports:
+ 		java.io.File: Used to create a file object with a file name for the scanner to iterate through.
+ 		java.io.FileNotFoundException: Used to throw an exception if the file isn't found.
+ 		java.util.Scanner: Used to take user input along with iterating through a file.
+ 		java.util.List: Used to create a list object.
+		java.util.ArrayList: Used to create an arrayList object.
+		java.util.Random: Used to randomly select a book for suggestRead method
+		java.util.Collections: Used to implement arrayList methods such as sort.
+		java.util.Comparator: Used to compare book objects using methods such as comparing.
+		
+	Data Structures:
+		class Book: to represent the books title and author we used strings, integers for the rating, and boolean for the read value.
+		class Management: to store the book objects we opted to use an arrayList for ease of use and access to methods such as sort.
+		
+	Design Patterns:
+		We used decomposition to break up the assignment into smaller more manageable pieces. We thought that the best way to do that was to
+		split the program into 3 classes being Book, Management, and MyLibrary. We wanted the code to be very well encapsulated, so we made sure
+		to initialize all instance variables as private, avoid any escaping references, and only allow the return of primitive data types. We 
+		made sure to use encompassing names for our variables, we made sure to not be reusing code opting for reusable methods.
+		
+		
+ 		

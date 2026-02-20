@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>Nested List</h1>
+        <script>
+            function changeColor(id){
+                var block = document.getElementById(id)
+                block.style["background-color"] = "yellow"
+            }
+            function setColors(element){
+                if (element.className == "level1"){
+                    element.style["font-size"] = "20px"
+                    element.style["color"] = "blue"
+                    element.style["background-color"] = "#F0F0F0"
+                    element.style["padding"] = "10px"
+                    element.style["border"] = "1px solid"
+                } else if (element.className == "level2") {
+                    element.style["font-size"] = "18px"
+                    element.style["color"] = "green"
+                    element.style["background-color"] = "#E0E0E0"
+                    element.style["padding"] = "10px"
+                    element.style["border"] = "1px solid"
+                } else if (element.className == "level3") {
+                    element.style["font-size"] = "16px"
+                    element.style["color"] = "orange"
+                    element.style["background-color"] = "#D0D0D0"
+                    element.style["padding"] = "10px"
+                    element.style["border"] = "1px solid"
+                }
+                console.log(element.innerText)
+                for(var i=0;i<element.children.length;i++){
+                    setColors(element.children[i])
+                }
+            }
+        </script>
+    </head>
+    <body style="background-color: black; color: white; padding: 10px;" onload="setColors(document.getElementById('list'))">
+        <ul id="list">
+            <li class="level1" id="1" onclick="changeColor('1')">
+                Category 1
+                <ul>
+                    <li class="level2" id="1.1" onclick="changeColor('1.1')">Subcategory 1.1
+                        <ul>
+                            <li class="level3" id="1.1.1" onclick="changeColor('1.1.1')">Internal 1.1.1</li>
+                        </ul>
+                    </li>
+                    <li class="level2" id="1.2" onclick="changeColor('1.2')">Subcategory 1.2
+                        <ul>
+                            <li class="level3" id="1.2.1" onclick="changeColor('1.2.1')">Internal 1.2.1</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="level1" id="2" onclick="changeColor('2')">
+                Category 2
+                <ul>
+                    <li class="level2" id="2.1" onclick="changeColor('2.1')">Subcategory 2.1
+                        <ul>
+                            <li class="level3" id="2.1.1" onclick="changeColor('2.1.1')">Internal 2.1.1</li>
+                        </ul>
+                    </li>
+                    <li class="level2" id="2.2" onclick="changeColor('2.2')">Subcategory 2.2
+                        <ul>
+                            <li class="level3" id="2.2.1" onclick="changeColor('2.2.1')">Internal 2.2.1</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="level1" id="3" onclick="changeColor('3')">
+                Category 3
+                <ul>
+                    <li class="level2" id="3.1" onclick="changeColor('3.1')">Subcategory 3.1
+                        <ul>
+                            <li class="level3" id="3.1.1" onclick="changeColor('3.1.1')">Internal 3.1.1</li>
+                        </ul>
+                    </li>
+                    <li class="level2" id="3.2" onclick="changeColor('3.2')">Subcategory 3.2
+                        <ul>
+                            <li class="level3" id="3.2.1" onclick="changeColor('3.2.1')">Internal 3.2.1</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </body>
+</html>

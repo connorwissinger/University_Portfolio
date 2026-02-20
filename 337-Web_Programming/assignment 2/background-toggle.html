@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <title>Background Color Toggle</title>
+    <script>
+        function toggle() {
+            var body = document.getElementsByTagName("body")[0]
+            if (body.style["background-color"] == "white"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }
+        }
+    </script>
+    <body style="background-color: black; color: white">
+        <h1 style="font-size: 30px;">Toggle Background Color</h1>
+        <a style="background-color: blue; color: white; font-size: 20px; padding: 5px" href="#" onclick="toggle()">Toggle Theme</a>
+        <div>
+            <p>This is really awesome sample text so you can see the text color changing</p>
+        </div>
+    </body>
+</html>

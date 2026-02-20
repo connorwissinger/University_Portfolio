@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #header{
+                background-color: gray;
+                font-size: 25px;
+            }
+            #diffColor{
+                background-color: navy;
+                color: beige;
+            }
+        </style>
+        <script>
+
+            function launchColor(){
+                var body = document.getElementsByTagName("body")[0]
+                body.style["background-color"] = "beige";
+                body.style["color"] = "navy";
+            }
+
+            function changeColor(){
+                var para = document.getElementsByClassName("colorSwap")
+                for (var i=0;i<para.length;i++){
+                    if (para[i].style["color"]=="navy") {
+                        para[i].style["color"] = "red"
+                    } else {
+                        para[i].style["color"] = "navy"
+                    }
+                }
+            }
+
+        </script>
+        <title>Home</title>
+    </head>
+    <body onload="launchColor()">
+        <!--nav bar-->
+        <div id="header">
+            <!--<a style="color: gold;" href="index.html">Home</a>-->
+            <a style="color: gold;" href="about.html">About</a>
+            <a style="color: gold;" href="portfolio.html">Portfolio</a>
+            <a style="color: gold;" href="contact.html">Contact Us</a>
+        </div>
+        <div>
+            <p>
+                <img src="perry.png">
+                <!--block element-->
+                <div id="diffColor">This is Perry the Platypus here are reasons why he is great:</div>
+                <!--inline element-->
+                <span class="colorSwap">He fights crime, </span>
+                <span class="colorSwap">he is cute, </span>
+                <span class="colorSwap">he has unbelievable physical ability.</span>
+            </p>
+        </div>
+        <input type="button" onclick="changeColor()" value="swap paragraph color">
+        <footer style="position: fixed; bottom: 15px; left: 250px">Website created by Arsha Wissinger</footer>
+    </body>
+</html>

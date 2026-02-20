@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <title>Font Size Toggle</title>
+    <script>
+        function toggle() {
+            var body = document.getElementsByTagName("body")[0]
+            var t = window.localStorage.getItem("font-size")
+            if (t==null||t=="12px"){
+                body.style["font-size"] = "24px"
+                window.localStorage.setItem("font-size","24px")
+            } else {
+                body.style["font-size"] = "12px"
+                window.localStorage.setItem("font-size","12px")
+            }
+
+        }
+
+        function getTheme() {
+            var body = document.getElementsByTagName("body")[0]
+            var t = window.localStorage.getItem("font-size")
+            if (t==null||t=="12px"){
+                body.style["font-size"] = "12px"
+                window.localStorage.setItem("font-size","12px")
+            } else {
+                body.style["font-size"] = "24px"
+                window.localStorage.setItem("font-size","24px")
+            }
+        }
+
+    </script>
+    <body onload="getTheme()">
+        <h1>Toggle Font Size</h1>
+        <a style="background-color: blue; color: white; font-size: 20px; padding: 5px" href="#" onclick="toggle()">Toggle Font Size</a>
+        <div>
+            <p>This is really awesome sample text so you can see the font size changing</p>
+        </div>
+    </body>
+</html>

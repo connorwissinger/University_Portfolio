@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <title>Contact</title>
+    <script> 
+        function toggle() 
+        {
+            var body = document.getElementsByTagName("body")[0]
+            if (body.style["background-color"] == "white"){
+                body.style["background-color"] = "black"
+                body.style["color"] = "white"
+            } else {
+                body.style["background-color"] = "white"
+                body.style["color"] = "black"
+            }
+        }
+    </script>
+    <body style="background-color: black; color: white; font-size: 10px">
+        
+        <h3 style="font-size: 25px; color: red;">Contact Us</h3>
+
+        <div>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="index.html">Home</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="about.html">About</a>
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="gallery.html">Gallery</a>
+            <!--<a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="contact.html">Contact</a>-->
+            <a style="background-color: blue; color: white; font-size: 20px; padding-right: 10px" href="#" onclick="toggle()">Toggle Theme</a>
+        </div>
+
+        <div>
+            <br>
+            <form action=""> <!--action allows for the data to be sent serverside-->
+                <div style="padding-bottom: 20px;">
+                    Name <input type="text" placeholder="First Last">
+                </div>
+                <div style="padding-bottom: 20px;">
+                    Email <input type="text" placeholder="firstlast@gmail.com">
+                </div>
+                <div style="padding-bottom: 20px;">
+                    Preferred method of contact: <br>
+                    Email <input type="radio" name="movieType" checked>
+                    Phone <input type="radio" name="movieType">
+                    Zoom <input type="radio" name="movieType">
+                </div>
+                <div style="padding-bottom: 20px;">
+                    Do you agree to terms and conditions? <br>
+                    I agree to the terms and conditions <input type="checkbox">
+                </div>
+                <div>
+                    <input type="submit" value="Submit Info">
+                </div>
+            </form>
+        </div>
+
+    </body>
+</html>

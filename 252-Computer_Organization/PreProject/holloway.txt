@@ -1,0 +1,23 @@
+root@aea1f8f10b38:~/asm1# ls -al
+total 4209
+drwxrwxrwx 1 root root     512 Jun  6 19:53 .
+drwx------ 1 root root    4096 Jun  6 19:52 ..
+-rwxrwxrwx 1 root root   72937 Jun  6 19:49 MARS_sim_screenshot.PNG
+-rwxrwxrwx 1 root root 4172980 Jun  6 18:37 Mars4.5la.jar
+drwxrwxrwx 1 root root     512 Jun  6 19:48 PreProject
+-rwxrwxrwx 1 root root     243 Jun  6 18:37 applin.c
+-rwxrwxrwx 1 root root    1808 Jun  6 18:37 asm_preProject.s
+-rwxrwxrwx 1 root root    6816 Jun  6 18:37 grade_preProject
+-rwxr-xr-x 1 root root   16208 Jun  6 19:53 holloway
+-rwxrwxrwx 1 root root     912 Jun  6 18:37 holloway.c
+-rw-r--r-- 1 root root    1016 Jun  6 19:45 madlibs.class
+-rwxrwxrwx 1 root root     533 Jun  6 18:33 madlibs.java
+-rwxrwxrwx 1 root root    5299 Jun  6 18:37 mips_checker.pl
+-rwxrwxrwx 1 root root     838 Jun  6 18:37 pawka.c
+-rwxrwxrwx 1 root root     168 Jun  6 18:37 stein.c
+-rwxrwxrwx 1 root root     111 Jun  6 18:37 test_01.out
+-rwxrwxrwx 1 root root     937 Jun  6 18:37 test_01.s
+-rwxrwxrwx 1 root root    1248 Jun  6 19:48 test_preProject.txt
+root@aea1f8f10b38:~/asm1# ./holloway
+hello world!
+root@aea1f8f10b38:~/asm1#
